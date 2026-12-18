@@ -1,0 +1,19 @@
+body {
+    background-color: #eaf4ef;
+}
+
+.navbar {
+    min-height: 48px;
+    font-size: 16px;
+}
+
+.sekcja1 {
+    margin: 60px 12px 12px;
+}
+
+.page-footer {
+    padding: 4px 8px;
+    font-size: 13px;
+    color: #245746;
+    border: 1px solid #245746;
+}
